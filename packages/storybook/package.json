@@ -26,7 +26,7 @@
     "dev:storybook": "start-storybook --config-dir config/ --no-manager-cache --port 6006"
   },
   "dependencies": {
-    "@babel/core": "7.21.8",
+    "@babel/core": "7.29.6",
     "@babel/preset-react": "7.18.6",
     "@etchteam/storybook-addon-status": "4.2.4",
     "@gemeente-denhaag/design-tokens-components": "0.2.3-alpha.295",
